@@ -1,0 +1,16 @@
+export default {
+  'app.name': 'React Web 模板',
+  'nav.home': '首页',
+  'nav.request': '请求示例',
+  'nav.store': '状态示例',
+  'home.title': '通用 React Web 初始模板',
+  'home.subtitle': '内置 Vite、TypeScript、Ant Design、Tailwind、Zustand、Axios 和 i18n。',
+  'home.primaryAction': '查看状态示例',
+  'home.secondaryAction': '查看请求示例',
+  'example.request.title': 'Axios 请求封装',
+  'example.request.description': '这个页面演示如何通过 src/utils/request.ts 组织 API 调用。',
+  'example.store.title': 'Zustand 状态管理',
+  'example.store.description': '主题色、语言偏好和计数器会持久化到 localStorage。',
+  'notFound.title': '页面不存在',
+  'notFound.backHome': '返回首页',
+}

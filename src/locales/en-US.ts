@@ -1,0 +1,16 @@
+export default {
+  'app.name': 'React Web Starter',
+  'nav.home': 'Home',
+  'nav.request': 'Request Example',
+  'nav.store': 'Store Example',
+  'home.title': 'Universal React Web Starter',
+  'home.subtitle': 'Built with Vite, TypeScript, Ant Design, Tailwind, Zustand, Axios, and i18n.',
+  'home.primaryAction': 'View Store Example',
+  'home.secondaryAction': 'View Request Example',
+  'example.request.title': 'Axios Request Wrapper',
+  'example.request.description': 'This page shows how to organize API calls with src/utils/request.ts.',
+  'example.store.title': 'Zustand State Management',
+  'example.store.description': 'Theme color, locale preference, and counter state persist to localStorage.',
+  'notFound.title': 'Page not found',
+  'notFound.backHome': 'Back Home',
+}

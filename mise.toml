@@ -1,0 +1,12 @@
+[tools]
+node = "22"
+pnpm = "10"
+
+[env]
+VITE_APP_BASE_API = "/api"
+
+[tasks]
+install = "pnpm install"
+dev = "pnpm dev"
+build = "pnpm build"
+lint = "pnpm lint"
